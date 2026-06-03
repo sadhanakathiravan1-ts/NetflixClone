@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+nav{
+    padding:20px 50px;
+}
+
+nav h1{
+    color:red;
+    font-size:40px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    text-align:center;
+    padding-top:50px;
+}
+
+.container h2{
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.plans{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.plan{
+    width:300px;
+    background:#181818;
+    padding:30px;
+    border-radius:15px;
+}
+
+.plan h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.plan h1{
+    color:red;
+    margin-bottom:20px;
+}
+
+.plan p{
+    margin:10px 0;
+}
+
+.plan button{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.plan button:hover{
+    background:#c11119;
+}
+
+.premium{
+    border:2px solid gold;
+}

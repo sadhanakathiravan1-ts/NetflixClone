@@ -1,0 +1,54 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    gap:50px;
+    padding-top:50px;
+}
+
+.poster-section img{
+    width:350px;
+    border-radius:15px;
+}
+
+.details-section{
+    flex:1;
+}
+
+.details-section h1{
+    color:red;
+    margin-bottom:20px;
+    font-size:50px;
+}
+
+.details-section p{
+    margin-bottom:20px;
+    font-size:20px;
+    line-height:1.6;
+}
+
+#downloadBtn{
+    display:inline-block;
+    background:red;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+#downloadBtn:hover{
+    background:#c11119;
+}

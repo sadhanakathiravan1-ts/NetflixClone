@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series Details</title>
+    <link rel="stylesheet" href="series.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="poster-section">
+        <img id="poster">
+    </div>
+
+    <div class="details-section">
+
+        <h1 id="title"></h1>
+
+        <p>
+            <strong>Description:</strong>
+            <span id="description"></span>
+        </p>
+
+        <p>
+            <strong>Creator:</strong>
+            <span id="author"></span>
+        </p>
+
+        <p>
+            <strong>Release Date:</strong>
+            <span id="releaseDate"></span>
+        </p>
+
+        <p>
+            <strong>Rating:</strong>
+            <span id="rating"></span>
+        </p>
+
+        <p>
+            <strong>Actors:</strong>
+            <span id="actors"></span>
+        </p>
+
+        <a id="downloadBtn" target="_blank">
+            Download Now
+        </a>
+
+    </div>
+
+</div>
+
+<script>
+
+document.getElementById("title").innerText =
+localStorage.getItem("title");
+
+document.getElementById("description").innerText =
+localStorage.getItem("description");
+
+document.getElementById("author").innerText =
+localStorage.getItem("author");
+
+document.getElementById("releaseDate").innerText =
+localStorage.getItem("releaseDate");
+
+document.getElementById("rating").innerText =
+localStorage.getItem("rating");
+
+document.getElementById("actors").innerText =
+localStorage.getItem("actors");
+
+document.getElementById("poster").src =
+localStorage.getItem("poster");
+
+document.getElementById("downloadBtn").href =
+localStorage.getItem("downloadLink");
+
+</script>
+
+</body>
+</html>

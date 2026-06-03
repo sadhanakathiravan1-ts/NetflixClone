@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Plan</title>
+    <link rel="stylesheet" href="plans.css">
+</head>
+<body>
+
+<nav>
+    <h1>NETFLIX</h1>
+</nav>
+
+<div class="container">
+
+    <h2>Choose the plan that's right for you</h2>
+
+    <div class="plans">
+
+        <div class="plan">
+            <h3>Basic</h3>
+            <h1>₹149</h1>
+            <p>480p Quality</p>
+            <p>1 Device</p>
+            <button onclick="selectPlan('Basic')">
+                Choose Plan
+            </button>
+        </div>
+
+        <div class="plan">
+            <h3>Standard</h3>
+            <h1>₹499</h1>
+            <p>1080p Full HD</p>
+            <p>2 Devices</p>
+            <button onclick="selectPlan('Standard')">
+                Choose Plan
+            </button>
+        </div>
+
+        <div class="plan premium">
+            <h3>Premium</h3>
+            <h1>₹649</h1>
+            <p>4K Ultra HD</p>
+            <p>4 Devices</p>
+            <button onclick="selectPlan('Premium')">
+                Choose Plan
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function selectPlan(plan){
+
+    localStorage.setItem("plan", plan);
+
+    alert(plan + " Plan Selected!");
+
+    // later redirect to payment page
+    // window.location.href = "payment.html";
+}
+</script>
+
+</body>
+</html>
