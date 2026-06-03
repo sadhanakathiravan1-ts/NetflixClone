@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+}
+
+.login-box{
+    width:400px;
+    background:#181818;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.login-box h1{
+    color:red;
+    margin-bottom:30px;
+}
+
+.login-box input{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:5px;
+    background:#333;
+    color:white;
+}
+
+.signin-btn{
+    width:100%;
+    padding:15px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-bottom:15px;
+}
+
+.signin-btn:hover{
+    background:#c11119;
+}
+
+.google-btn{
+    width:100%;
+    padding:15px;
+    background:white;
+    color:black;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.google-btn:hover{
+    background:#e6e6e6;
+}
+
+p{
+    color:white;
+    margin:15px 0;
+}
+.accounts{
+    display:none;
+    margin-top:20px;
+    background:#222;
+    padding:10px;
+    border-radius:8px;
+}
+
+.accounts h3{
+    color:white;
+    margin-bottom:10px;
+}
+
+.account{
+    background:#333;
+    color:white;
+    padding:12px;
+    margin-bottom:8px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.account:hover{
+    background:#444;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Sign In</title>
+    <link rel="stylesheet" href="signin.css">
+</head>
+<body>
+
+<div class="login-box">
+
+    <h1>Sign In</h1>
+
+    <input type="email" id="email" placeholder="Email">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button class="signin-btn" onclick="signIn()">
+        Sign In
+    </button>
+
+    <p>OR</p>
+
+    <button class="google-btn" onclick="googleSignIn()">
+        Continue with Google
+    </button>
+    <div id="googleAccounts" class="accounts">
+
+    <h3>Choose an Account</h3>
+
+    <div class="account"
+         onclick="googleLogin('sadhanakathiravan@gmail.com')">
+        sadhanakathiravan@gmail.com
+    </div>
+
+    <div class="account"
+         onclick="googleLogin('user@gmail.com')">
+        shaliniarjun@gmail.com
+    </div>
+
+    <div class="account"
+         onclick="googleLogin('netflix@gmail.com')">
+        kathir@gmail.com
+    </div>
+
+</div>
+
+</div>
+
+<script>
+
+function signIn(){
+
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if(email === "" || password === ""){
+        alert("Please enter email and password");
+        return;
+    }
+
+    let username = email.split("@")[0];
+
+    localStorage.setItem("username", username);
+
+    alert(username + " is signed in");
+
+    window.location.href = "netflix.html";
+}
+
+function googleSignIn(){
+
+    document.getElementById("googleAccounts").style.display =
+    "block";
+
+}
+function googleLogin(email){
+
+    let username = email.split("@")[0];
+
+    localStorage.setItem("username", username);
+
+    alert(username + " is signed in");
+
+    window.location.href = "netflix.html";
+}
+
+</script>
+
+</body>
+</html>
